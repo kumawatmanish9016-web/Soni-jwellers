@@ -1,23 +1,30 @@
-import logo from './logo.svg';
-import './App.css';
+import React, { useState } from "react";
+import "bootstrap/dist/css/bootstrap.min.css";
+import "./App.css";
+import First from "./pages/First";
+import Second from "./pages/Second";
+import Third from "./pages/Third";
+import Forth from "./pages/Forth";
+import Fifth from "./pages/Fifth";
+import Sixth from "./pages/Sixth";
+import Seventh from "./pages/Seventh";
+
+
 
 function App() {
+  const [menuOpen, setMenuOpen] = useState(false);
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div>
+
+      <First />
+      <Second />
+      <Third />
+      <Forth />
+      <Fifth />
+      <Sixth />
+      <Seventh />
+     
     </div>
   );
 }
