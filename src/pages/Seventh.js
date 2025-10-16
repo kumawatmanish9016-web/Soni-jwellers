@@ -117,10 +117,10 @@ export default function Seventh() {
                 <p className="ff">Faq</p>
               </div>
             </div>
-            <div className="col-md-4 col-12">
+            <div className="col-md-4 col-12 mb-4 mb-md-0">
               <div className="footer-box">
-                <h4 className="footer-title">Newsletter</h4>
-                <p>
+                <h4 className="footer-title ff-1">Newsletter</h4>
+                 <p>
                   Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut
                   elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus
                   leo.
