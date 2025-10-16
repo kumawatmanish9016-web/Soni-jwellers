@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/Soni-jwellers/static/css/main.c98c82bf.css",
+    "main.js": "/Soni-jwellers/static/js/main.76877eb1.js",
+    "static/js/453.96060428.chunk.js": "/Soni-jwellers/static/js/453.96060428.chunk.js",
+    "static/media/2.jpg": "/Soni-jwellers/static/media/2.9f7b5e20a95bba0461b8.jpg",
+    "static/media/1.jpg": "/Soni-jwellers/static/media/1.a6eb40000e21e8938681.jpg",
+    "static/media/6.jpg": "/Soni-jwellers/static/media/6.f67e27f209ca2a5071c7.jpg",
+    "index.html": "/Soni-jwellers/index.html",
+    "main.c98c82bf.css.map": "/Soni-jwellers/static/css/main.c98c82bf.css.map",
+    "main.76877eb1.js.map": "/Soni-jwellers/static/js/main.76877eb1.js.map",
+    "453.96060428.chunk.js.map": "/Soni-jwellers/static/js/453.96060428.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c98c82bf.css",
+    "static/js/main.76877eb1.js"
+  ]
+}
